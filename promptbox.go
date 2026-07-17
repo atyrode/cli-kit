@@ -239,7 +239,8 @@ func (b *PromptBox) syncAnswerViewport() {
 // Init starts the spinner ticking.
 func (b PromptBox) Init() tea.Cmd { return b.spin.Tick }
 
-// Focused reports whether the box currently owns keyboard input.
+// Busy reports whether a request is in flight (streaming or awaiting the
+// backend).
 func (b PromptBox) Busy() bool { return b.state == boxBusy }
 
 func readToken(seq int, ch <-chan string) tea.Cmd {

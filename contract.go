@@ -8,7 +8,7 @@ import "context"
 // implements only what it offers, and Run detects what's present and mounts the
 // matching UI. Nothing here knows about any specific tool's internals.
 //
-// See DESIGN-promptbox.md for the full rationale (issues #115/#120/#121).
+// See DESIGN-promptbox.md for the full rationale (atyrode/dotfiles#115/#120/#121).
 
 // Asker answers a prompt read-only, streaming the answer as string chunks on the
 // returned channel and closing it when the answer is complete. Cancelling ctx
