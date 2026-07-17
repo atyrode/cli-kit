@@ -38,14 +38,6 @@ const (
 	GReset  = "↻︎"
 )
 
-// Nerd Font glyphs for the model-residency indicator: a memory chip plus an
-// on/off toggle. Require a Nerd Font (the CLIs already assume one).
-const (
-	GMemory    = "" //  nf-fa-memory — the local model chip
-	GToggleOn  = "" //  resident in RAM
-	GToggleOff = "" //  evicted
-)
-
 // Shared styles built from the palette.
 var (
 	StDim    = lipgloss.NewStyle().Foreground(lipgloss.Color(CDim))

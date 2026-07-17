@@ -101,7 +101,9 @@ The box streams `Propose`, runs `Parse`, and emits `ActionsProposedMsg` — the
 host applies the actions **immediately** (live preview) and snapshots its prior
 state. `enter` emits `ActionsConfirmedMsg` (keep; it carries the original
 prompt, so a launcher can forward it), `esc` emits `ActionsRevertedMsg`
-(restore the snapshot). Apply actions through the **same code path as a manual
+(restore the snapshot). A host whose applied set differs from the parsed
+proposal (derived or repaired changes) sends `AppliedActionsMsg` back so the
+box's "applied" list stays truthful. Apply actions through the **same code path as a manual
 change** — the closed `Action{Key, Value}` set *is* your tool's agent-facing API
 surface.
 
